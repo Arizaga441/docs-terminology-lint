@@ -1,0 +1,34 @@
+{
+  "mode": "demo",
+  "pages": [
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/start",
+      "path": "start.md",
+      "format": "markdown"
+    },
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/reference",
+      "path": "clean.md",
+      "format": "markdown"
+    },
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "url": "https://docs.example.test/unavailable",
+      "format": "markdown"
+    }
+  ]
+}

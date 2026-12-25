@@ -1,0 +1,10 @@
+{
+  "name": "docs-terminology-lint",
+  "description": "Check documentation wording against explicit glossary rules with source line numbers, supported code exclusions and a reproducible offline demo.",
+  "topics": [
+    "python",
+    "documentation",
+    "web-scraping",
+    "data-quality"
+  ]
+}

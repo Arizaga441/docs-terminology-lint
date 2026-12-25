@@ -1,0 +1,142 @@
+{
+  "summary": {
+    "mode": "demo",
+    "findings": 3,
+    "review_records": 2,
+    "page_states": {
+      "review": 1,
+      "checked": 1,
+      "not_checked": 1
+    }
+  },
+  "findings": [
+    {
+      "url": "https://docs.example.test/start",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 1,
+      "accepted": true,
+      "line": 3,
+      "column": 5,
+      "end_column": 14,
+      "rule": "product-case",
+      "kind": "case",
+      "observed": "Meadow cli",
+      "preferred": "Meadow CLI",
+      "context": "The Meadow cli accepts a whitelist of project names."
+    },
+    {
+      "url": "https://docs.example.test/start",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 1,
+      "accepted": true,
+      "line": 3,
+      "column": 26,
+      "end_column": 34,
+      "rule": "retired-allow-term",
+      "kind": "forbidden",
+      "observed": "whitelist",
+      "preferred": "allowlist",
+      "context": "The Meadow cli accepts a whitelist of project names."
+    },
+    {
+      "url": "https://docs.example.test/start",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 1,
+      "accepted": true,
+      "line": 4,
+      "column": 3,
+      "end_column": 11,
+      "rule": "retired-deny-term",
+      "kind": "forbidden",
+      "observed": "blacklist",
+      "preferred": "denylist",
+      "context": "A blacklist belongs in the retired wording examples."
+    }
+  ],
+  "review": [
+    {
+      "url": "https://docs.example.test/start",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 1,
+      "accepted": true,
+      "reason": "unclosed_fence",
+      "opening_line": 12
+    },
+    {
+      "url": "https://docs.example.test/unavailable",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "task_id": null,
+      "observation": 3,
+      "accepted": false,
+      "reason": "unaccepted_observation"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://docs.example.test/start",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 1,
+      "accepted": true,
+      "scan_status": "review",
+      "findings": 3,
+      "fenced_lines_skipped": 5
+    },
+    {
+      "url": "https://docs.example.test/reference",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 2,
+      "accepted": true,
+      "scan_status": "checked",
+      "findings": 0,
+      "fenced_lines_skipped": 0
+    },
+    {
+      "url": "https://docs.example.test/unavailable",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "task_id": null,
+      "observation": 3,
+      "accepted": false,
+      "reason": "unaccepted_observation",
+      "scan_status": "not_checked"
+    }
+  ],
+  "scope": "Literal whole-word rules; top-level fences and balanced same-line backtick spans only. No automatic rewriting or complete Markdown interpretation."
+}

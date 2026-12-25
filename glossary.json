@@ -1,0 +1,20 @@
+[
+  {
+    "id": "product-case",
+    "kind": "case",
+    "term": "Meadow CLI",
+    "preferred": "Meadow CLI"
+  },
+  {
+    "id": "retired-allow-term",
+    "kind": "forbidden",
+    "term": "whitelist",
+    "preferred": "allowlist"
+  },
+  {
+    "id": "retired-deny-term",
+    "kind": "forbidden",
+    "term": "blacklist",
+    "preferred": "denylist"
+  }
+]
